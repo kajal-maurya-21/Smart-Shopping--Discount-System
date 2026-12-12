@@ -35,7 +35,7 @@ It helps users understand how conditional statements and operators can be used t
 4. Run:
 
 ```bash
-python main.py
+python smart_shopping_project.py
 ```
 ## 🎯 What I Learned
 - Using logical operators.
